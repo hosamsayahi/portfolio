@@ -6,12 +6,40 @@
    <meta name="viewport" content="width=device-width, initial-scale=1">
    <title>Portfolio</title>
    <meta name="description" content="my personal portfolio">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet">
+   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+   <style>
+      * {
+         font-family: "Roboto", sans-serif;
+         font-optical-sizing: auto;
+         font-style: normal;
+         font-variation-settings: "wdth" 100;
+      }
+   </style>
+
 </head>
 
+
 <body>
-   <div>
-      hello
+   <div class="w-full h-[90vh] flex flex-col justify-center items-center gap-[12px]">
+      <h1 class="font-bold text-3xl w-full text-center" data-aos="fade-up">
+         Hello, I'm Hosam
+      </h1>
+      <p class="font-regular text-md w-full text-center" data-aos="fade-up">
+         It's Nice To Have You Here
+      </p>
    </div>
 </body>
+<script>
+   AOS.init({
+      duration: 500,
+   });
+</script>
 
 </html>
